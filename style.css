@@ -1,0 +1,181 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+h2 {
+    color: #333;
+    text-align: center;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+li span {
+    flex-grow: 1;
+}
+.completed {
+    text-decoration: line-through;
+    color: #888;
+    font-style: italic;
+}
+
+li span {
+    cursor: pointer;
+    flex-grow: 1;
+}
+.navbar {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #28a745; /* Turns green when you hover */
+}form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+#contactForm button {
+    background-color: #007bff;
+}
+
+#contactForm button:hover {
+    background-color: #0056b3;
+}
+.skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background: #e9ecef;
+    margin: 5px 0;
+    padding: 10px;
+    border-left: 5px solid #28a745;
+    border-radius: 4px;
+}
+/* This code only runs on screens smaller than 600px (Phones) */
+@media screen and (max-width: 600px) {
+    .container {
+        width: 90%; /* Make the box wider on small screens */
+        padding: 10px;
+    }
+
+    .navbar a {
+        display: block; /* Stack menu links vertically */
+        margin: 10px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem; /* Make text smaller on phones */
+    }
+}
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes the image a circle */
+    border: 3px solid #28a745;
+    display: block;
+    margin: 0 auto 20px;
+}
+.search-area {
+    margin-bottom: 20px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #007bff; /* Blue border to distinguish from input */
+    border-radius: 5px;
+    font-size: 16px;
+}
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-time {
+    font-size: 0.7rem;
+    color: #888;
+    margin-top: 2px;
+}
